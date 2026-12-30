@@ -46,6 +46,7 @@ html[lang=en] .alt{direction:rtl;text-align:left}
 .nav a:hover,.nav a.on{background:rgba(216,180,120,.22);color:#fff}
 :focus-visible{outline:3px solid var(--goldb);outline-offset:2px}
 </style>
+<div class="prog" id="prog" aria-hidden="true"></div>
 <header class="top">
   <div class="in">
     <a class="brand" href="#home" style="color:inherit;text-decoration:none"><i>Sc</i><div><span class="ar">قسم العلوم</span><span class="en">Science Department</span><small><span class="ar">مدرسة شخبوط بن سلطان</span><span class="en">Shakhbout Bin Sultan School</span></small></div></a>
@@ -74,31 +75,56 @@ html[lang=en] .alt{direction:rtl;text-align:left}
 @keyframes sp{to{transform:rotate(360deg)}}
 @media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.atom{max-width:300px;order:-1}.kp{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
-<section class="band hero" id="home"><div class="orbs" aria-hidden="true"><i></i><i></i><i></i></div><div class="wrap">
+<section class="band hero" id="home"><div class="orbs" aria-hidden="true"><i></i><i></i><i></i><i></i><b style="top:14%;inset-inline-start:6%">H₂O</b><b style="top:70%;inset-inline-start:4%;animation-delay:-4s">F = ma</b><b style="top:20%;inset-inline-start:46%;animation-delay:-8s">DNA</b><b style="bottom:10%;inset-inline-start:40%;animation-delay:-2s">CO₂</b><b style="top:8%;inset-inline-end:8%;animation-delay:-6s">λ</b><b style="bottom:18%;inset-inline-end:4%;animation-delay:-10s">ATP</b></div><div class="wrap">
   <div>
     <span class="eyebrow"><span class="ar">العام الأكاديمي 2026–2027 · الصفوف 9–12</span><span class="en">Academic year 2026–2027 · Grades 9–12</span></span>
     <h1><span class="ar">بوابة أعمال <span class="g">قسم العلوم</span></span><span class="en">The <span class="g">Science Department</span> Portal</span></h1>
     <p><span class="ar">خطتنا، أدواتنا، اجتماعاتنا، وبيانات طلابنا في مكان واحد، لتكون كل حصة علوم بمستوى «جيد» فأفضل. العام الأكاديمي 2026–2027، الصفوف 9–12.</span><span class="en">Our plan, tools, meetings and student data in one place, so every science lesson is “Good” or better. Academic year 2026–2027, Grades 9–12.</span></p>
+    <div class="dchips"><span class="dch dc-c"><svg class='ico' viewBox='0 0 24 24' aria-hidden='true'><path d='M9 3h6M10 3v6L4.5 18.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3'/><path d='M7 15h10'/></svg><span class="ar">الكيمياء</span><span class="en">Chemistry</span></span><span class="dch dc-p"><svg class='ico' viewBox='0 0 24 24' aria-hidden='true'><circle cx='12' cy='12' r='1.6'/><ellipse cx='12' cy='12' rx='10' ry='4'/><ellipse cx='12' cy='12' rx='10' ry='4' transform='rotate(60 12 12)'/><ellipse cx='12' cy='12' rx='10' ry='4' transform='rotate(120 12 12)'/></svg><span class="ar">الفيزياء</span><span class="en">Physics</span></span><span class="dch dc-b"><svg class='ico' viewBox='0 0 24 24' aria-hidden='true'><path d='M7 3c0 5 10 5 10 9s-10 4-10 9M17 3c0 5-10 5-10 9s10 4 10 9'/><path d='M8.5 6.5h7M8.5 17.5h7M10 9.5h4M10 14.5h4'/></svg><span class="ar">الأحياء</span><span class="en">Biology</span></span></div>
     <div class="cta"><a class="btn pri" href="#hubs"><span class="ar">استكشف محاور القسم</span><span class="en">Explore the department</span></a><a class="btn gh" href="#library" id="ctaDl"></a></div>
     <div class="kp">
-      <div><b>11</b><span class="ar">معلمًا في القسم</span><span class="en">teachers</span></div>
-      <div><b>18</b><span class="ar">مؤشر أداء معتمدًا</span><span class="en">approved KPIs</span></div>
+      <div><b data-count="11">11</b><span class="ar">معلمًا في القسم</span><span class="en">teachers</span></div>
+      <div><b data-count="18">18</b><span class="ar">مؤشر أداء معتمدًا</span><span class="en">approved KPIs</span></div>
       <div><b><bdi dir="ltr">9–12</bdi></b><span class="ar">الصفوف · عام ومتقدم</span><span class="en">grades · general &amp; advanced</span></div>
       <div><b><bdi dir="ltr">40·40·20</bdi></b><span class="ar">أوزان التقييم المستمر</span><span class="en">CA weights</span></div>
       <div><b><bdi dir="ltr">3·2·1</bdi></b><span class="ar">دعم · أساسي · تحدٍّ</span><span class="en">support · core · challenge</span></div>
       <div><b>45′</b><span class="ar">روتين حصة موحد</span><span class="en">unified routine</span></div>
     </div>
   </div>
-  <svg class="atom" viewBox="0 0 400 400" aria-hidden="true">
-    <defs><radialGradient id="nuc" cx="40%" cy="35%"><stop offset="0" stop-color="#f3dcae"/><stop offset="1" stop-color="#b98b45"/></radialGradient>
-    <radialGradient id="glow"><stop offset="0" stop-color="rgba(216,180,120,.35)"/><stop offset="1" stop-color="rgba(216,180,120,0)"/></radialGradient></defs>
-    <circle cx="200" cy="200" r="190" fill="url(#glow)"/>
-    <g class="spin1"><ellipse class="orb" cx="200" cy="200" rx="175" ry="62"/><circle class="e" cx="375" cy="200" r="9"/></g>
-    <g class="spin2"><ellipse class="orb" cx="200" cy="200" rx="175" ry="62" transform="rotate(60 200 200)"/><circle class="e" cx="200" cy="200" r="8" transform="rotate(60 200 200) translate(-175 0)"/></g>
-    <g class="spin3"><ellipse class="orb" cx="200" cy="200" rx="175" ry="62" transform="rotate(120 200 200)"/><circle class="e" cx="200" cy="200" r="8" transform="rotate(120 200 200) translate(175 0)"/></g>
-    <circle cx="200" cy="200" r="46" fill="url(#nuc)"/>
-    <text x="200" y="214" text-anchor="middle" font-family="Readex Pro,sans-serif" font-weight="700" font-size="40" fill="#06301b">Sc</text>
-  </svg>
+  <svg class="atom sci" viewBox="0 0 480 480" aria-hidden="true">
+<defs>
+<linearGradient id="gC" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c084fc"/><stop offset="1" stop-color="#ec4899"/></linearGradient>
+<linearGradient id="gP" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#6366f1"/></linearGradient>
+<linearGradient id="gB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4ade80"/><stop offset="1" stop-color="#14b8a6"/></linearGradient>
+<radialGradient id="nuc3" cx="38%" cy="32%"><stop offset="0" stop-color="#fff6de"/><stop offset=".55" stop-color="#e9c27f"/><stop offset="1" stop-color="#a87a38"/></radialGradient>
+<radialGradient id="glow3"><stop offset="0" stop-color="rgba(255,255,255,.2)"/><stop offset="1" stop-color="rgba(255,255,255,0)"/></radialGradient>
+</defs>
+<circle cx="240" cy="240" r="228" fill="url(#glow3)"/>
+<circle class="ring rA" cx="240" cy="240" r="205" fill="none" stroke="rgba(255,255,255,.16)" stroke-width="1.5" stroke-dasharray="2 12"/>
+<circle class="ring rB" cx="240" cy="240" r="168" fill="none" stroke="rgba(216,180,120,.22)" stroke-width="1.2" stroke-dasharray="14 10"/>
+<g class="links" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="4 9">
+<path d="M240 200 L240 112" stroke="url(#gC)"/><path d="M206 262 L126 308" stroke="url(#gB)"/><path d="M274 262 L354 308" stroke="url(#gP)"/>
+</g>
+<g class="o1"><ellipse cx="240" cy="240" rx="112" ry="38" fill="none" stroke="url(#gC)" stroke-width="2.2"/><circle cx="352" cy="240" r="8" fill="#f5d0fe"/></g>
+<g class="o2"><g transform="rotate(60 240 240)"><ellipse cx="240" cy="240" rx="112" ry="38" fill="none" stroke="url(#gP)" stroke-width="2.2"/><circle cx="128" cy="240" r="7" fill="#bae6fd"/></g></g>
+<g class="o3"><g transform="rotate(120 240 240)"><ellipse cx="240" cy="240" rx="112" ry="38" fill="none" stroke="url(#gB)" stroke-width="2.2"/><circle cx="352" cy="240" r="7" fill="#bbf7d0"/></g></g>
+<circle class="pulse" cx="240" cy="240" r="36" fill="none" stroke="#e9c27f" stroke-width="2"/>
+<circle cx="240" cy="240" r="36" fill="url(#nuc3)"/>
+<text x="240" y="253" text-anchor="middle" font-family="Readex Pro,sans-serif" font-weight="700" font-size="34" fill="#06301b">Sc</text>
+<g class="sat" style="animation-delay:0s"><circle cx="240" cy="68" r="44" fill="url(#gC)"/><circle cx="240" cy="68" r="44" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="1.5"/>
+<g transform="translate(240 68)" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-9 -22h18M-6 -22v13L-18 13a5 5 0 0 0 4.3 7.5h27.4A5 5 0 0 0 18 13L6 -9v-13"/><path d="M-12 6h24" stroke-width="2"/>
+<circle class="bub" cx="-4" cy="12" r="2.6" fill="#fff" stroke="none"/><circle class="bub" style="animation-delay:-.7s" cx="4" cy="14" r="2" fill="#fff" stroke="none"/><circle class="bub" style="animation-delay:-1.4s" cx="0" cy="10" r="1.6" fill="#fff" stroke="none"/></g></g>
+<g class="sat" style="animation-delay:-2s"><circle cx="104" cy="322" r="44" fill="url(#gB)"/><circle cx="104" cy="322" r="44" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="1.5"/>
+<g fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"><path d="M94 297c0 13 20 12 20 25s-20 12-20 25M114 297c0 13-20 12-20 25s20 12 20 25"/><line class='rung' style='animation-delay:0.00s' x1='93' y1='299.0' x2='115' y2='299.0'/><line class='rung' style='animation-delay:-0.25s' x1='93' y1='306.7' x2='115' y2='306.7'/><line class='rung' style='animation-delay:-0.50s' x1='93' y1='314.3' x2='115' y2='314.3'/><line class='rung' style='animation-delay:-0.75s' x1='93' y1='322.0' x2='115' y2='322.0'/><line class='rung' style='animation-delay:-1.00s' x1='93' y1='329.7' x2='115' y2='329.7'/><line class='rung' style='animation-delay:-1.25s' x1='93' y1='337.3' x2='115' y2='337.3'/><line class='rung' style='animation-delay:-1.50s' x1='93' y1='345.0' x2='115' y2='345.0'/></g></g>
+<g class="sat" style="animation-delay:-4s"><circle cx="376" cy="322" r="44" fill="url(#gP)"/><circle cx="376" cy="322" r="44" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="1.5"/>
+<path class="wave" d="M348 314 q7 -16 14 0 t14 0 t14 0 t14 0" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+<text x="376" y="346" text-anchor="middle" font-family="Readex Pro,sans-serif" font-weight="700" font-size="13" fill="#fff">E = mc²</text></g>
+<g font-family="IBM Plex Sans Arabic,sans-serif" font-weight="700" font-size="15" text-anchor="middle" fill="#fff">
+<text class="ar" x="240" y="134">الكيمياء</text><text class="en" x="240" y="134">Chemistry</text>
+<text class="ar" x="104" y="390">الأحياء</text><text class="en" x="104" y="390">Biology</text>
+<text class="ar" x="376" y="390">الفيزياء</text><text class="en" x="376" y="390">Physics</text></g>
+<g class="tw"><circle cx="70" cy="120" r="3" fill="#f0abfc"/><circle cx="410" cy="150" r="2.5" fill="#7dd3fc" style="animation-delay:-1s"/><circle cx="420" cy="420" r="3" fill="#86efac" style="animation-delay:-2s"/><circle cx="60" cy="430" r="2" fill="#f3dcae" style="animation-delay:-.5s"/><circle cx="330" cy="40" r="2.5" fill="#f3dcae" style="animation-delay:-1.6s"/><circle cx="150" cy="40" r="2" fill="#86efac" style="animation-delay:-2.4s"/></g>
+</svg>
 </div></section>
 
 <style>
@@ -114,7 +140,22 @@ html[lang=en] .alt{direction:rtl;text-align:left}
 @media(max-width:980px){.pt{grid-template-columns:repeat(6,minmax(0,1fr))}}
 @media(max-width:600px){.pt{grid-template-columns:repeat(3,minmax(0,1fr))}.el{aspect-ratio:auto;min-height:92px}}
 </style>
-<section class="band hubs" id="hubs" aria-label="Sections"><div class="wrap">
+<section class="band disc" aria-label="Science disciplines"><div class="wrap">
+  <div class="hh"><div><span class="kick"><span class="ar">تخصصات القسم</span><span class="en">Our disciplines</span></span><h2><span class="ar">ثلاثة علوم ورؤية واحدة</span><span class="en">Three sciences, one vision</span></h2><p><span class="ar">نُدرّس الكيمياء والفيزياء والأحياء بروح واحدة: استقصاء وتجريب وربط بالحياة وبالإمارات.</span><span class="en">We teach chemistry, physics and biology with one approach: inquiry, experiment and links to life and to the UAE.</span></p></div></div>
+  <div class="dg">
+    <article class="dcard dc-c rv"><div class="dart"><svg viewBox="0 0 240 150" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><g class='spinS' style='transform-origin:72px 76px'><path d='M72.0 46.0 L98.0 61.0 L98.0 91.0 L72.0 106.0 L46.0 91.0 L46.0 61.0Z'/><line x1='72.0' y1='52.6' x2='92.3' y2='64.3'/><line x1='92.3' y1='87.7' x2='72.0' y2='99.4'/><line x1='51.7' y1='87.7' x2='51.7' y2='64.3'/><line x1='72.0' y1='46.0' x2='72.0' y2='32.5' stroke-opacity='.6'/><circle cx='72.0' cy='29.5' r='3.4' fill='rgba(255,255,255,.75)' stroke='none'/><line x1='98.0' y1='91.0' x2='109.7' y2='97.8' stroke-opacity='.6'/><circle cx='112.3' cy='99.2' r='3.4' fill='rgba(255,255,255,.75)' stroke='none'/><line x1='46.0' y1='91.0' x2='34.3' y2='97.8' stroke-opacity='.6'/><circle cx='31.7' cy='99.2' r='3.4' fill='rgba(255,255,255,.75)' stroke='none'/><circle cx='72.0' cy='46.0' r='5' fill='#fff' stroke='none'/><circle cx='98.0' cy='61.0' r='5' fill='#fff' stroke='none'/><circle cx='98.0' cy='91.0' r='5' fill='#fff' stroke='none'/><circle cx='72.0' cy='106.0' r='5' fill='#fff' stroke='none'/><circle cx='46.0' cy='91.0' r='5' fill='#fff' stroke='none'/><circle cx='46.0' cy='61.0' r='5' fill='#fff' stroke='none'/></g>
+<path d="M160 34h34M166 34v26l-22 44a8 8 0 0 0 7 11h52a8 8 0 0 0 7-11l-22-44V34"/><path d="M151 92h62l9 16a6 6 0 0 1-5 8h-70a6 6 0 0 1-5-8z" fill="rgba(255,255,255,.3)" stroke="none"/>
+<circle class="bub" cx="172" cy="104" r="4" fill="#fff" stroke="none"/><circle class="bub" style="animation-delay:-.8s" cx="186" cy="100" r="3" fill="#fff" stroke="none"/><circle class="bub" style="animation-delay:-1.6s" cx="179" cy="108" r="2.4" fill="#fff" stroke="none"/></g></svg></div><span class="dico"><svg class='ico' viewBox='0 0 24 24' aria-hidden='true'><path d='M9 3h6M10 3v6L4.5 18.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3'/><path d='M7 15h10'/></svg></span><h3><span class="ar">الكيمياء</span><span class="en">Chemistry</span></h3><p><span class="ar">المادة وتركيبها، والروابط والتفاعلات والطاقة، من البتروكيماويات إلى تحلية المياه في الإمارات.</span><span class="en">Matter, bonding, reactions and energy, from petrochemicals to desalination in the UAE.</span></p><div class="gr"><span><span class="ar">10 متقدم</span><span class="en">G10 Adv</span></span><span><span class="ar">11 عام</span><span class="en">G11 Gen</span></span><span><span class="ar">11 متقدم</span><span class="en">G11 Adv</span></span><span><span class="ar">12 عام</span><span class="en">G12 Gen</span></span></div></article>
+    <article class="dcard dc-p rv"><div class="dart"><svg viewBox="0 0 240 150" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round">
+<path d="M30 14h70" stroke-opacity=".7"/><g class="pend" style="transform-origin:65px 14px"><line x1="65" y1="14" x2="65" y2="96"/><circle cx="65" cy="104" r="11" fill="#fff" stroke="none"/></g>
+<path class="wave" d="M120 118 q10 -24 20 0 t20 0 t20 0 t20 0 t20 0" stroke-width="3"/>
+<g class="spinS" style="transform-origin:180px 56px"><ellipse cx="180" cy="56" rx="38" ry="13"/><ellipse cx="180" cy="56" rx="38" ry="13" transform="rotate(60 180 56)"/><ellipse cx="180" cy="56" rx="38" ry="13" transform="rotate(120 180 56)"/></g><circle cx="180" cy="56" r="6" fill="#fff" stroke="none"/></g></svg></div><span class="dico"><svg class='ico' viewBox='0 0 24 24' aria-hidden='true'><circle cx='12' cy='12' r='1.6'/><ellipse cx='12' cy='12' rx='10' ry='4'/><ellipse cx='12' cy='12' rx='10' ry='4' transform='rotate(60 12 12)'/><ellipse cx='12' cy='12' rx='10' ry='4' transform='rotate(120 12 12)'/></svg></span><h3><span class="ar">الفيزياء</span><span class="en">Physics</span></h3><p><span class="ar">الحركة والقوى والطاقة والموجات والكهرباء، من محطة براكة إلى نور أبوظبي.</span><span class="en">Motion, forces, energy, waves and electricity, from Barakah to Noor Abu Dhabi.</span></p><div class="gr"><span><span class="ar">9 متقدم</span><span class="en">G9 Adv</span></span><span><span class="ar">10 متقدم</span><span class="en">G10 Adv</span></span><span><span class="ar">11 متقدم</span><span class="en">G11 Adv</span></span><span><span class="ar">12 متقدم</span><span class="en">G12 Adv</span></span></div></article>
+    <article class="dcard dc-b rv"><div class="dart"><svg viewBox="0 0 240 150" aria-hidden="true"><g fill="none" stroke="#fff" stroke-linecap="round"><g stroke-width="1.8" stroke-opacity=".75"><line class='rung2' style='animation-delay:0.00s;transform-origin:18px 75px' x1='18' y1='75.0' x2='18' y2='75.0'/><line class='rung2' style='animation-delay:-0.18s;transform-origin:31px 75px' x1='31' y1='89.4' x2='31' y2='60.6'/><line class='rung2' style='animation-delay:-0.36s;transform-origin:44px 75px' x1='44' y1='100.2' x2='44' y2='49.8'/><line class='rung2' style='animation-delay:-0.54s;transform-origin:57px 75px' x1='57' y1='104.9' x2='57' y2='45.1'/><line class='rung2' style='animation-delay:-0.72s;transform-origin:70px 75px' x1='70' y1='102.3' x2='70' y2='47.7'/><line class='rung2' style='animation-delay:-0.90s;transform-origin:83px 75px' x1='83' y1='93.0' x2='83' y2='57.0'/><line class='rung2' style='animation-delay:-1.08s;transform-origin:96px 75px' x1='96' y1='79.2' x2='96' y2='70.8'/><line class='rung2' style='animation-delay:-1.26s;transform-origin:109px 75px' x1='109' y1='64.5' x2='109' y2='85.5'/><line class='rung2' style='animation-delay:-1.44s;transform-origin:122px 75px' x1='122' y1='52.3' x2='122' y2='97.7'/><line class='rung2' style='animation-delay:-1.62s;transform-origin:135px 75px' x1='135' y1='45.7' x2='135' y2='104.3'/><line class='rung2' style='animation-delay:-1.80s;transform-origin:148px 75px' x1='148' y1='46.2' x2='148' y2='103.8'/><line class='rung2' style='animation-delay:-1.98s;transform-origin:161px 75px' x1='161' y1='53.8' x2='161' y2='96.2'/><line class='rung2' style='animation-delay:-2.16s;transform-origin:174px 75px' x1='174' y1='66.6' x2='174' y2='83.4'/><line class='rung2' style='animation-delay:-2.34s;transform-origin:187px 75px' x1='187' y1='81.5' x2='187' y2='68.5'/><line class='rung2' style='animation-delay:-2.52s;transform-origin:200px 75px' x1='200' y1='94.7' x2='200' y2='55.3'/><line class='rung2' style='animation-delay:-2.70s;transform-origin:213px 75px' x1='213' y1='103.1' x2='213' y2='46.9'/></g><polyline points="18,75.0 22,79.6 26,84.1 30,88.4 34,92.3 38,95.9 42,98.9 46,101.4 50,103.3 54,104.5 58,105.0 62,104.8 66,103.9 70,102.3 74,100.0 78,97.2 82,93.9 86,90.1 90,85.9 94,81.5 98,76.9 102,72.3 106,67.8 110,63.4 114,59.3 118,55.6 122,52.3 126,49.6 130,47.4 134,45.9 138,45.1 142,45.0 146,45.7 150,47.0 154,48.9 158,51.5 162,54.7 166,58.3 170,62.3 174,66.6 178,71.1 182,75.7 186,80.3 190,84.8 194,89.0 198,92.9 202,96.4 206,99.4 210,101.8 214,103.5 218,104.6 222,105.0" stroke-width="3"/><polyline points="18,75.0 22,70.4 26,65.9 30,61.6 34,57.7 38,54.1 42,51.1 46,48.6 50,46.7 54,45.5 58,45.0 62,45.2 66,46.1 70,47.7 74,50.0 78,52.8 82,56.1 86,59.9 90,64.1 94,68.5 98,73.1 102,77.7 106,82.2 110,86.6 114,90.7 118,94.4 122,97.7 126,100.4 130,102.6 134,104.1 138,104.9 142,105.0 146,104.3 150,103.0 154,101.1 158,98.5 162,95.3 166,91.7 170,87.7 174,83.4 178,78.9 182,74.3 186,69.7 190,65.2 194,61.0 198,57.1 202,53.6 206,50.6 210,48.2 214,46.5 218,45.4 222,45.0" stroke-width="3" stroke-opacity=".8"/></g></svg></div><span class="dico"><svg class='ico' viewBox='0 0 24 24' aria-hidden='true'><path d='M7 3c0 5 10 5 10 9s-10 4-10 9M17 3c0 5-10 5-10 9s10 4 10 9'/><path d='M8.5 6.5h7M8.5 17.5h7M10 9.5h4M10 14.5h4'/></svg></span><h3><span class="ar">الأحياء</span><span class="en">Biology</span></h3><p><span class="ar">الخلية والوراثة والأنظمة الحية والبيئة، من أشجار القرم إلى التنوع الحيوي في الإمارات.</span><span class="en">Cells, genetics, living systems and ecology, from mangroves to UAE biodiversity.</span></p><div class="gr"><span><span class="ar">9 متقدم</span><span class="en">G9 Adv</span></span><span><span class="ar">11 عام</span><span class="en">G11 Gen</span></span><span><span class="ar">11 متقدم</span><span class="en">G11 Adv</span></span><span><span class="ar">12 عام</span><span class="en">G12 Gen</span></span><span><span class="ar">12 متقدم</span><span class="en">G12 Adv</span></span></div></article>
+  </div>
+  <div class="also rv"><b><span class="ar">وأيضًا</span><span class="en">Also</span></b><span><span class="ar">العلوم · 9 و10 عام (بالعربية)</span><span class="en">Science · G9–10 General (Arabic)</span></span><span><span class="ar">العلوم الصحية · 11 و12</span><span class="en">Health Sciences · G11–12</span></span></div>
+</div></section>
+
+<section class="band hubs" id="hubs" aria-label="Sections"><div class="symbg" aria-hidden="true"><b style="top:8%;inset-inline-start:3%">NaCl</b><b style="top:40%;inset-inline-end:2%;animation-delay:-5s">E = hf</b><b style="bottom:8%;inset-inline-start:8%;animation-delay:-9s">C₆H₁₂O₆</b><b style="top:62%;inset-inline-start:46%;animation-delay:-3s">v = λf</b><b style="top:18%;inset-inline-end:30%;animation-delay:-7s">pH</b></div><div class="wrap">
   <div class="hh"><div><span class="kick"><span class="ar">محاور البوابة</span><span class="en">Portal hubs</span></span><h2><span class="ar">كل ما يخص القسم في ستة محاور</span><span class="en">Everything in six hubs</span></h2><p><span class="ar">اختر محورًا ليفتح في صفحة مستقلة، وتنقّل داخله بين الموضوعات من الشريط العلوي للمحور.</span><span class="en">Pick a hub to open it on its own page, then move between its topics from the hub's tab bar.</span></p></div></div>
   <div class="hubg" id="hubg"></div>
   <div class="quick" id="quick"></div>
@@ -125,7 +166,7 @@ html[lang=en] .alt{direction:rtl;text-align:left}
 .sec{display:none}
 .sec.show{display:block;animation:vin .45s cubic-bezier(.2,.7,.2,1)}
 @keyframes vin{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-body.view .hero,body.view .ptb,body.view .homex{display:none}
+body.view .hero,body.view .ptb,body.view .homex,body.view .disc{display:none}
 body.view main{min-height:70vh}
 .crumb{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:18px;font-size:14px;color:var(--mut)}
 .crumb a{color:var(--g);text-decoration:none;font-weight:600;display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:99px;background:color-mix(in srgb,var(--g) 9%,transparent)}
@@ -438,6 +479,120 @@ body.view .hubs{display:none}
 
 </style>
 
+<style>
+/* v3: chemistry · physics · biology, more colour and motion */
+:root{--chem1:#a855f7;--chem2:#ec4899;--phys1:#0ea5e9;--phys2:#6366f1;--bio1:#22c55e;--bio2:#14b8a6}
+.prog{position:fixed;top:0;inset-inline-start:0;height:3px;width:0;z-index:60;background:linear-gradient(90deg,var(--chem1),var(--chem2),var(--phys1),var(--bio1),var(--goldb));box-shadow:0 0 12px rgba(168,85,247,.6)}
+.brand i{background:conic-gradient(from 0deg,#f3dcae,#f0abfc,#7dd3fc,#86efac,#f3dcae);animation:spinb 10s linear infinite}
+.brand i{position:relative}
+@keyframes spinb{to{filter:hue-rotate(360deg)}}
+
+/* hero */
+.hero{background:linear-gradient(125deg,#041f12,#0b4a2a 30%,#0f2f5c 55%,#3b1460 78%,#0b4a2a);background-size:280% 280%;animation:heroBg 22s ease-in-out infinite;padding-block:clamp(52px,7vw,104px)}
+@keyframes heroBg{0%,100%{background-position:0% 40%}50%{background-position:100% 60%}}
+.hero::before{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='97' viewBox='0 0 56 97'%3E%3Cpath d='M28 0l28 16v32L28 64 0 48V16zM28 64v33' fill='none' stroke='%23ffffff' stroke-opacity='.06'/%3E%3C/svg%3E");mask-image:radial-gradient(ellipse at 30% 40%,#000 20%,transparent 75%)}
+.hero::after{height:4px;background:linear-gradient(90deg,transparent,var(--chem2),var(--phys1),var(--bio1),var(--goldb),transparent)}
+.orbs i:nth-child(1){background:#16a34a}
+.orbs i:nth-child(2){background:#a855f7;opacity:.35}
+.orbs i:nth-child(3){background:#0ea5e9;opacity:.35}
+.orbs i:nth-child(4){width:280px;height:280px;background:#ec4899;opacity:.22;top:55%;inset-inline-start:30%;animation-delay:-14s}
+.orbs b{position:absolute;font:700 clamp(18px,2.4vw,30px)/1 "Readex Pro",sans-serif;color:rgba(255,255,255,.09);animation:float2 14s ease-in-out infinite;white-space:nowrap;direction:ltr}
+@keyframes float2{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-22px) rotate(4deg)}}
+.hero h1 span.g{background:linear-gradient(90deg,#f3dcae,#f0abfc,#7dd3fc,#86efac,#f3dcae);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:gtext 9s linear infinite}
+@keyframes gtext{to{background-position:300% 0}}
+.hero h1,.hero p,.dchips,.cta,.kp,.eyebrow{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.hero h1{animation-delay:.08s}.hero p{animation-delay:.16s}.dchips{animation-delay:.24s}.cta{animation-delay:.32s}.kp{animation-delay:.4s}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.dchips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.dch{display:inline-flex;align-items:center;gap:8px;padding:7px 14px 7px 12px;border-radius:99px;color:#fff;font-weight:700;font-size:14px;border:1px solid rgba(255,255,255,.25);box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 10px 24px -14px rgba(0,0,0,.6)}
+.dch .ico{font-size:18px}
+.dc-c.dch{background:linear-gradient(135deg,rgba(168,85,247,.75),rgba(236,72,153,.7))}
+.dc-p.dch{background:linear-gradient(135deg,rgba(14,165,233,.75),rgba(99,102,241,.7))}
+.dc-b.dch{background:linear-gradient(135deg,rgba(34,197,94,.75),rgba(20,184,166,.7))}
+.kp div{position:relative;overflow:hidden}
+.kp div::before{content:"";position:absolute;inset-inline:0;top:0;height:3px;background:linear-gradient(90deg,var(--chem1),var(--phys1),var(--bio1))}
+.kp div:nth-child(3n+2)::before{background:linear-gradient(90deg,var(--phys1),var(--bio1),var(--goldb))}
+.kp div:nth-child(3n)::before{background:linear-gradient(90deg,var(--bio1),var(--goldb),var(--chem2))}
+.atom.sci{max-width:500px;filter:drop-shadow(0 30px 60px rgba(0,0,0,.35))}
+.sci .o1,.sci .o2,.sci .o3,.sci .rA,.sci .rB{transform-origin:240px 240px}
+.sci .o1{animation:sp 8s linear infinite}.sci .o2{animation:sp 12s linear infinite reverse}.sci .o3{animation:sp 16s linear infinite}
+.sci .rA{animation:sp 70s linear infinite}.sci .rB{animation:sp 50s linear infinite reverse}
+.sci .links path{animation:dash 1.6s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-26}}
+.sci .pulse{transform-origin:240px 240px;animation:pulse2 2.6s ease-out infinite}
+@keyframes pulse2{from{transform:scale(1);opacity:.9}to{transform:scale(2.1);opacity:0}}
+.sat{animation:bob 5.5s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-9px)}}
+.bub{animation:bub 2.1s ease-in infinite}
+@keyframes bub{0%{transform:translateY(0);opacity:0}20%{opacity:1}100%{transform:translateY(-26px);opacity:0}}
+.rung{transform-box:fill-box;transform-origin:center;animation:rung 1.75s ease-in-out infinite}
+@keyframes rung{50%{transform:scaleX(.15)}}
+.wave{stroke-dasharray:8 6;animation:dash 1.2s linear infinite}
+.tw circle{animation:tw 3s ease-in-out infinite}
+@keyframes tw{50%{opacity:.15}}
+
+/* three disciplines */
+.disc{position:relative;background:linear-gradient(180deg,var(--bg),var(--soft))}
+.dg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+@media(max-width:980px){.dg{grid-template-columns:minmax(0,1fr)}}
+.dcard{position:relative;overflow:hidden;isolation:isolate;border-radius:28px;padding:22px 22px 20px;color:#fff;box-shadow:0 30px 60px -38px var(--dk);transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+.dcard::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(420px circle at var(--mx,80%) var(--my,0%),rgba(255,255,255,.22),transparent 45%)}
+.dcard::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.14) 48%,transparent 62%);transform:translateX(-120%);animation:shine 7s ease-in-out infinite}
+@keyframes shine{0%,60%{transform:translateX(-120%)}100%{transform:translateX(120%)}}
+.dcard:hover{transform:translateY(-8px)}
+.dc-c.dcard{--dk:#a855f7;background:linear-gradient(145deg,#2e0a57,#7c3aed 52%,#db2777)}
+.dc-p.dcard{--dk:#0ea5e9;background:linear-gradient(145deg,#0a1f4d,#2563eb 52%,#06b6d4)}
+.dc-b.dcard{--dk:#22c55e;background:linear-gradient(145deg,#04301f,#0f766e 50%,#16a34a)}
+.dart{height:150px;margin:-6px -6px 6px;border-radius:20px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);display:grid;place-items:center;overflow:hidden}
+.dart svg{width:100%;height:100%}
+.dico{position:absolute;top:150px;inset-inline-end:22px;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;font-size:27px;background:#fff;color:var(--dk);box-shadow:0 12px 24px -10px rgba(0,0,0,.5)}
+.dcard h3{font-size:clamp(24px,2.6vw,30px);margin:18px 0 6px}
+.dcard p{margin:0;color:rgba(255,255,255,.9);font-size:15.5px;line-height:1.7}
+.gr{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.gr span{font-size:12.5px;font-weight:700;padding:4px 10px;border-radius:99px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.22)}
+.spinS{animation:sp 14s linear infinite}
+.pend{animation:pend 2.4s ease-in-out infinite alternate}
+@keyframes pend{from{transform:rotate(26deg)}to{transform:rotate(-26deg)}}
+.rung2{animation:rung2 2s ease-in-out infinite}
+@keyframes rung2{50%{transform:scaleY(.2)}}
+.also{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:18px}
+.also b{color:var(--mut);font-size:14px}
+.also span{font-weight:600;font-size:14px;padding:7px 14px;border-radius:12px;background:var(--card);border:1px solid var(--line);color:var(--gd)}
+
+/* hubs: colour, spotlight, tilt, reveal */
+.hubs{position:relative;overflow:hidden}
+.hubs>.wrap{position:relative;z-index:1}
+.symbg b{position:absolute;font:700 clamp(20px,3vw,38px)/1 "Readex Pro",sans-serif;color:color-mix(in srgb,var(--g) 9%,transparent);animation:float2 16s ease-in-out infinite;direction:ltr;white-space:nowrap}
+.hub{background:radial-gradient(380px circle at var(--mx,90%) var(--my,0%),color-mix(in srgb,var(--hc) 11%,transparent),transparent 45%),var(--card);transform-style:preserve-3d;will-change:transform}
+.hub::after{height:5px;background:linear-gradient(90deg,var(--hc),var(--h2),var(--hc));background-size:200% 100%;animation:gtext 6s linear infinite}
+.hi{background:linear-gradient(145deg,var(--hc),var(--h2))}
+.hub:hover .hi{animation:wob .8s ease}
+@keyframes wob{30%{transform:rotate(-10deg) scale(1.08)}60%{transform:rotate(6deg) scale(1.05)}}
+.tags span{background:linear-gradient(135deg,color-mix(in srgb,var(--hc) 12%,transparent),color-mix(in srgb,var(--h2) 12%,transparent))}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.hubg .hub:nth-child(2),.dg .dcard:nth-child(2){transition-delay:.08s}
+.hubg .hub:nth-child(3),.dg .dcard:nth-child(3){transition-delay:.16s}
+.hubg .hub:nth-child(5){transition-delay:.08s}.hubg .hub:nth-child(6){transition-delay:.16s}
+
+/* hub page banners */
+.ban{background:radial-gradient(520px 260px at 85% 10%,rgba(255,255,255,.18),transparent 60%),linear-gradient(135deg,color-mix(in srgb,var(--bc) 82%,#fff),var(--bc) 45%,color-mix(in srgb,var(--bc) 55%,#020617))}
+.ban>div:first-child{position:relative;z-index:1}
+.ban::before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.12) 48%,transparent 62%);transform:translateX(-120%);animation:shine 8s ease-in-out infinite;pointer-events:none}
+.ban h2,.ban p,.bsym{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+.ban p{animation-delay:.1s}
+.tab{position:relative;overflow:hidden}
+.tab[aria-selected=true]{background:linear-gradient(135deg,var(--tc),color-mix(in srgb,var(--tc) 72%,#000))}
+.card{transition:transform .25s,box-shadow .25s,border-color .25s}
+.grid .card:hover,.cyc4 .card:hover{border-color:color-mix(in srgb,var(--c) 40%,var(--line))}
+footer{position:relative}
+footer::before{content:"";position:absolute;inset-inline:0;top:0;height:4px;background:linear-gradient(90deg,var(--chem1),var(--chem2),var(--phys1),var(--phys2),var(--bio1),var(--goldb))}
+@media(max-width:820px){.atom.sci{max-width:330px}}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
+.tags>span>span,.gr>span>span,.also>span>span{padding:0;border:0;background:none;box-shadow:none;border-radius:0}
+
+</style>
+
 <footer class="band"><div class="wrap">
   <div><b><span class="ar">قسم العلوم · مدرسة شخبوط بن سلطان</span><span class="en">Science Department · Shakhbout Bin Sultan School</span></b><br><span class="ar">العام الأكاديمي 2026–2027 · الحلقة الثالثة، الصفوف 9–12</span><span class="en">Academic year 2026–2027 · Cycle 3, Grades 9–12</span></div>
   <div><span class="ar">إعداد: أ. عمرو نبيل، منسق قسم العلوم</span><span class="en">Prepared by Mr. Amr Nabil, Science Department Coordinator</span></div>
@@ -482,7 +637,7 @@ const SUBH={};HUBS.forEach(h=>h[8].forEach(x=>SUBH[x]=h[0]));
 const QA=[['library','dl','تحميل النماذج','Download templates'],['routine','clock','روتين الحصة','Lesson routine'],['checklist','check','قائمة جودة الحصة','Lesson checklist'],['parents','usercheck','تقارير أولياء الأمور','Parent reports'],['kpis','bars','مؤشرات الأداء','KPIs']];
 document.getElementById('nav').innerHTML=`<a href="#home" data-id="home">${ic('house')}${B('الرئيسية','Home')}</a>`+HUBS.map(h=>`<a href="#${h[0]}" data-id="${h[0]}">${ic(h[5])}${B(h[1],h[2])}</a>`).join('');
 document.getElementById('ctaDl').innerHTML=ic('dl')+B('تحميل النماذج','Download templates');
-document.getElementById('hubg').innerHTML=HUBS.map((h,i)=>`<a class="hub" href="#${h[0]}" style="--hc:var(${h[6]})"><span class="hn"><bdi dir="ltr">0${i+1}</bdi></span><span class="hi">${ic(h[5])}</span><h3>${B2(h[1],h[2])}</h3><p>${B(h[3],h[4])}</p><span class="tags">${h[8].map(x=>{const t=SEC.find(y=>y[0]==x);return `<span>${B(t[3],t[4])}</span>`}).join('')}</span><span class="go">${B('ادخل المحور ←','Open hub →')}</span></a>`).join('');
+document.getElementById('hubg').innerHTML=HUBS.map((h,i)=>`<a class="hub rv" href="#${h[0]}" style="--hc:var(${h[6]});--h2:${['#06b6d4','#84cc16','#f97316','#ec4899','#6366f1','#10b981'][i]}"><span class="hn"><bdi dir="ltr">0${i+1}</bdi></span><span class="hi">${ic(h[5])}</span><h3>${B2(h[1],h[2])}</h3><p>${B(h[3],h[4])}</p><span class="tags">${h[8].map(x=>{const t=SEC.find(y=>y[0]==x);return `<span>${B(t[3],t[4])}</span>`}).join('')}</span><span class="go">${B('ادخل المحور ←','Open hub →')}</span></a>`).join('');
 document.getElementById('quick').innerHTML=`<b>${B('وصول سريع:','Quick access:')}</b>`+QA.map(q=>`<a href="#${q[0]}">${ic(q[1])}${B(q[2],q[3])}</a>`).join('');
 
 const BC={plan:'#0F6B3C',lead:'#0a64a0',assess:'#a86f12',support:'#b23f2b',quality:'#5a479e',init:'#20706b'};
@@ -779,6 +934,38 @@ try{setLang(localStorage.getItem('sci-lang')||'ar')}catch(e){setLang('ar')}
 route(location.hash.slice(1),false);
 
 }
+</script>
+<script>
+(function(){
+var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* scroll progress */
+var pr=document.getElementById('prog');
+function prog(){var h=document.documentElement,max=h.scrollHeight-h.clientHeight;if(pr)pr.style.width=(max>0?h.scrollTop/max*100:0)+'%'}
+window.addEventListener('scroll',prog,{passive:true});prog();
+/* reveal on scroll */
+var rv=[].slice.call(document.querySelectorAll('.rv'));
+function showAll(){rv.forEach(function(e){e.classList.add('in')})}
+if(reduce||!('IntersectionObserver' in window)){showAll()}else{
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+  rv.forEach(function(e){io.observe(e)});setTimeout(showAll,4000);}
+/* count-up figures */
+var cs=[].slice.call(document.querySelectorAll('[data-count]'));
+if(!reduce)cs.forEach(function(el){var t=+el.dataset.count,st=null;el.textContent='0';
+  function f(ts){if(!st)st=ts;var p=Math.min((ts-st)/1400,1),e=1-Math.pow(1-p,3);el.textContent=Math.round(t*e);if(p<1)requestAnimationFrame(f)}
+  setTimeout(function(){requestAnimationFrame(f)},450)});
+/* spotlight + tilt on cards */
+var fine=window.matchMedia&&matchMedia('(hover:hover) and (pointer:fine)').matches;
+[].slice.call(document.querySelectorAll('.hub,.dcard')).forEach(function(c){
+  c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+    c.style.setProperty('--mx',(x*100)+'%');c.style.setProperty('--my',(y*100)+'%');
+    if(fine&&!reduce)c.style.transform='perspective(900px) rotateX('+((.5-y)*7).toFixed(2)+'deg) rotateY('+((x-.5)*9).toFixed(2)+'deg) translateY(-6px)'});
+  c.addEventListener('pointerleave',function(){c.style.transform=''});
+});
+/* hero parallax */
+var art=document.querySelector('.atom.sci'),hero=document.getElementById('home');
+if(art&&hero&&fine&&!reduce)hero.addEventListener('pointermove',function(e){var r=hero.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;art.style.transform='translate('+(x*-18).toFixed(1)+'px,'+(y*-14).toFixed(1)+'px)'});
+})();
+
 </script>
 </body>
 </html>
